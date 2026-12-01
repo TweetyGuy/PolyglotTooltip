@@ -48,8 +48,8 @@ public class Ae2ExtendedPatternTerminalMixin
     public void polyglot$refreshSearch() {
         cachedSearches.clear();
         patternSearchCache.clear();
-        if ((Object) this == Minecraft.getInstance().screen) {
-            refreshList();
+        if ((Object) this == com.starskyxiii.polyglottooltip.integration.SearchScreenRefresh.currentScreen()) {
+                refreshList();
         }
     }
     //?}
