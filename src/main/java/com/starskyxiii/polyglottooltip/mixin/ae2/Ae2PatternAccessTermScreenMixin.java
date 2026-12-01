@@ -100,8 +100,8 @@ public class Ae2PatternAccessTermScreenMixin
         //? if neoforge && >=1.21.1 {
         patternSearchText.clear();
         //?}
-        if ((Object) this == Minecraft.getInstance().screen) {
-            refreshList();
+        if ((Object) this == com.starskyxiii.polyglottooltip.integration.SearchScreenRefresh.currentScreen()) {
+                refreshList();
         }
     }
     //?}
