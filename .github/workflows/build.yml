@@ -39,6 +39,12 @@ jobs:
           - project: 26.1.2-fabric
             loader: fabric
             java: '25'
+          - project: 26.3-neoforge
+            loader: neoforge
+            java: '25'
+          - project: 26.3-fabric
+            loader: fabric
+            java: '25'
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
