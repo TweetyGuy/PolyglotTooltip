@@ -16,12 +16,22 @@ public final class SearchScreenRefresh {
         return generation;
     }
 
+    public static Object currentScreen() {
+        Minecraft minecraft = Minecraft.getInstance();
+        //? if >=26.2 {
+        /*return minecraft.gui.screen();
+        *///?} else {
+        return minecraft.screen;
+        //?}
+    }
+
     public static void invalidate() {
         Minecraft minecraft = Minecraft.getInstance();
         Runnable refresh = () -> {
             generation++;
-            if (minecraft.screen instanceof Refreshable) {
-                ((Refreshable) minecraft.screen).polyglot$refreshSearch();
+            Object screen = currentScreen();
+            if (screen instanceof Refreshable) {
+                ((Refreshable) screen).polyglot$refreshSearch();
             }
         };
         if (minecraft.isSameThread()) {
