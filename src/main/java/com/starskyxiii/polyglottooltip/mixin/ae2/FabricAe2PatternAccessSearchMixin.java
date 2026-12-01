@@ -50,8 +50,8 @@ public class FabricAe2PatternAccessSearchMixin
     @Override
     public void polyglot$refreshSearch() {
         cachedSearches.clear();
-        if ((Object) this == Minecraft.getInstance().screen) {
-            refreshList();
+        if ((Object) this == com.starskyxiii.polyglottooltip.integration.SearchScreenRefresh.currentScreen()) {
+                refreshList();
         }
     }
     *///?}
