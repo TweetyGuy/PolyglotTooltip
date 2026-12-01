@@ -40,8 +40,8 @@ public class Ae2AssemblerMatrixMixin
 
     @Override
     public void polyglot$refreshSearch() {
-        if ((Object) this == Minecraft.getInstance().screen) {
-            refreshList();
+        if ((Object) this == com.starskyxiii.polyglottooltip.integration.SearchScreenRefresh.currentScreen()) {
+                refreshList();
         }
     }
     //?}
