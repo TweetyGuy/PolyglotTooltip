@@ -1,7 +1,7 @@
 plugins {
     id("java-library")
     id("maven-publish")
-    id("net.neoforged.moddev") version "2.0.141"
+    id("net.neoforged.moddev") version "2.0.147"
     id("idea")
 }
 
@@ -150,7 +150,7 @@ dependencies {
     compileOnly("com.refinedmods.refinedstorage:refinedstorage-common:${property("refined_storage.version")}")
     compileOnly("mezz.jei:jei-${sc.current.version}-common-api:${property("jei.version")}")
     compileOnly("mezz.jei:jei-${sc.current.version}-neoforge-api:${property("jei.version")}")
-    compileOnly("com.blamejared.searchables:Searchables-common-${sc.current.version}:1.0.2")
+    compileOnly("com.blamejared.searchables:Searchables-common-${(findProperty("searchables.mc") as String?) ?: sc.current.version}:1.0.2")
     compileOnly("maven.modrinth:jade:${property("jade.version")}")
 
     val opencc4jVersion = "1.14.0"
